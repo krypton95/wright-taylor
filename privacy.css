@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #efe7e9;
+}
+h1,
+h3{
+    font-family: serif;
+    color: black;
+    line-height: 1;
+}
+.privacy{
+    margin-bottom: 65px;
+}
+.privacy h1{
+    font-size: 45px;
+    margin: 0;
+    margin-left: 10%;
+}
+h3{
+    font-size: 25px;
+    margin: 0;
+    margin-bottom: 20px;
+    margin-left: 10%;
+}
+p{
+    margin: 0 0 20px;
+    max-width: 70vh;
+    font-size: 20px;
+    margin-left: 10%;
+}
+@media (max-width: 900px){
+    .privacy h1{
+        position: relative;
+    left: 5px;
+    font-size: 38px;
+    top: 5px;
+    }
+    h3{
+        font-size: 25px;
+    }
+p{
+    font-size: 20px;
+    max-width: 80%;
+    line-height: 1.5;
+}
+}
+@media (max-width: 650px){
+    .privacy {
+        position: relative;
+    margin-bottom: 40px;
+    }
+    .privacy h1{
+        font-size: 30px;
+    margin-left: 5%;
+    margin-right: 5%;
+    position: static;
+    left: auto;
+    }
+    h3{
+        font-size: 20px;
+        margin-left: 5%;
+        margin-right: 5%;
+    max-width: 100%;
+    }
+}
+@media (max-width: 500px) {
+    .privacy h1{
+        font-size: 30px;
+        line-height: 1;
+    }
+    h3{
+        font-size: 20px;
+position: relative;
+margin-bottom: 15px;
+top: 5px;
+    }
+    p{
+        font-size: 15px;
+               margin-bottom: 20px;
+    }
+}

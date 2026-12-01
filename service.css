@@ -1,0 +1,378 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #efe7e9;
+    overflow-x: hidden;
+}
+.service-section{
+    width: 100%;
+    padding: 100px;
+    background-color: #efe7e9;
+    text-align: center;
+}
+.section-heading{
+    max-width: 550px;
+    margin: 0 auto 70px;
+}
+.section-heading h1{
+    font-weight: normal;
+font-size: 55px;
+margin-bottom: 25px;
+}
+.section-heading h2{
+    font-size: 30px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+.section-heading p{
+    font-size: 15px;
+    line-height: 1.5;
+}
+.services-grid{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    width: 100%;
+}
+.service-item{
+    min-height: 320px;
+padding: 65px 40px;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+text-align: center;
+}
+.service-item:nth-child(odd){
+    border-right: 1px solid lightgray; 
+}
+.service-icon{
+    width: 50px;
+    height: 50px;
+    font-size: 40px;
+    margin-bottom: 35px;
+    color: goldenrod;
+}
+.service-item h3{
+    font-weight: normal;
+    margin-bottom: 15px;
+    font-size: 25px;
+}
+.split-banner{
+    width: 100%;
+    display: flex;
+    min-height: 550px;
+}
+.service-item p{
+    max-width: 350px;
+    font-size: 15px;
+    line-height: 1.5;
+}
+.split-left{
+     margin-left: 40px;
+    margin-top: 40px;
+    width: 50%;
+    background-color: #d9531e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.split-left img{
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+.split-right{
+     margin-right: 40px;
+    margin-top: 40px;
+    width: 50%;
+    background-color: #d9531e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contact{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 100vh;
+    padding-left: 70px;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+.contact-left{
+    background: #d9531e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contact-left img{
+    display: block;
+    width: 45%;
+    max-width: 320px;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+}
+.contact-right{
+    background: #efe7e9;
+    display: flex;
+    flex-direction: column;
+    padding:  80px 70px;
+    text-align: center;
+justify-content: center;
+}
+.contact-right h2{
+    font-size: 65px;
+    color: #3b1a1d;
+    font-weight: 500;
+    line-height: 1;
+    margin: 0 0 16px;
+}
+.contact-right > p{
+color: #3b1a1d;
+margin: 0 0 70px;
+line-height: 1; 
+    font-size: 20px;
+}
+.contact-right form{
+       display: flex;
+    flex-direction: column;
+max-width: 520px;
+width: 100%;
+margin: 0 auto;
+text-align: left;
+gap: 30px;
+}
+.name-fields{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+.contact-right input, 
+.contact-right textarea{
+    width: 100%;
+    box-sizing: border-box;
+padding: 10px 0;
+color: #3b1a1d;
+background: transparent;
+border: none;
+border-radius: 1px solid #3b1a1d;
+outline: none;
+border-radius: 0;
+font-size: 15px;
+font-family: Arial, Helvetica, sans-serif;
+}
+.contact-right textarea{
+    height: 100px;
+    resize: none;
+}
+.contact-right input::placeholder,
+.contact-right textarea::placeholder{
+    color: #6b5a5c;
+}
+.contact-right input:focus,
+.contact-right textarea:focus{
+    border-bottom-width: 2px;
+}
+.contact-right button{
+    padding: 15px;
+    font-size: 15px;
+    color: white;
+    background: #3b2a2d;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+.contact-right button:hover{
+    background: gray;
+}
+.error {
+display: none;
+align-items: center;
+gap: 10px;
+margin-top: 10px;
+font-family: Helvetica, Arial, sans-serif;
+font-size: 13px;
+color: #b3261e;
+}
+@media (max-width: 900px){
+        .service-section{
+        padding: 70px 40px;
+    }
+    .section-heading{
+        margin-bottom: 50px;
+max-width: 500px;
+    }
+.section-heading h1{
+    font-size: 40px;
+}  
+.section-heading h2{
+    font-size: 25px;
+}
+.services-grid{
+    grid-template-columns: repeat(2, 1fr);
+}
+.service-item{
+    padding: 45px 25px;
+min-height: 300px;
+}
+.service-item h3{
+    font-size: 25px;
+}
+.service-item p{
+    font-size: 15px;
+}
+.split-banner {
+    min-height: 450px;
+}
+.split-left {
+    margin-left: 30px;
+margin-top: 30px;
+}
+.split-right{
+    margin-right: 30px;
+    margin-top: 30px;
+}
+.contact{
+    padding: 40px;
+}
+.contact-right{
+    padding: 50px 35px;
+}
+.contact-right h2{
+    font-size: 50px;
+}
+}
+@media (max-width: 650px){
+    .service-section{
+        padding: 65px 30px;
+    }
+.section-heading{
+    max-width: 100%;
+    margin-bottom: 35px;
+}
+.section-heading h1{
+    margin-bottom: 30px;
+font-size: 40px;
+}
+.section-heading h2{
+    font-size: 25px;
+}
+.section-heading p{
+    font-size: 15px;
+}
+.services-grid{
+    grid-template-columns: 1fr;
+}
+.service-item{
+    position: relative;
+    padding: 40px 20px;
+    min-height: 250px;
+}
+.service-icon{
+    height: 45px;
+width: 45px;
+margin-bottom: 15px;
+font-size: 30px;
+}
+.service-item h3{
+    font-size: 20px;
+}
+.service-item p{
+    font-size: 15px;
+}
+.split-banner{
+    min-height: auto;
+    flex-direction: column;
+}
+.split-left {
+    width: 100%;
+height: 500px;
+margin: 20px 20px 0;
+overflow: hidden;
+position: relative;
+}
+.split-left img{
+    height: 100%;
+width: 100%;
+object-fit: cover;
+position: absolute;
+top: 0;
+left: 0;
+}
+.split-right{
+    width: 100%;
+margin: 0 20px 15px;
+min-height: 300px;
+}
+.contact{
+    grid-template-columns: 1fr;
+    min-height: auto;
+padding: 25px 20px;
+}
+.contact-left{
+   min-height: 350px;
+}
+.contact-left img{
+    width: 50%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.contact-right{
+    padding: 50px 20px;
+}
+.contact-right h2{
+    font-size: 40px;
+}
+.contact-right p{
+    font-size: 15px;
+    margin-bottom: 40px;
+}
+.contact-right form{
+    gap: 20px;
+}
+.name-fields{
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+.contact-right button{
+    position: relative;
+font-size: 15px;
+padding: 15px;
+}
+}
+@media (max-width: 500px){
+    .service-section{
+        padding: 40px 10px;
+    }
+.section-heading h2{
+    font-size: 20px;
+}
+.section-heading h1{
+    font-size: 30px;
+}
+.section-heading p{
+    font-size: 15px;
+}
+.service-item {
+    min-height: 200px;
+    padding: 30px 10px;
+}
+.service-item h3{
+    font-size: 20px;
+}
+.service-icon{
+    margin-bottom: 15px;
+font-size: 30px;
+}
+.split-left{
+    width: 100%;
+min-height: 250px;
+margin: 0 15px 15px;
+}
+
+}
